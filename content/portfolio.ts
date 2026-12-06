@@ -173,4 +173,4 @@ export const navLinks = [
   { label: 'CONTACT', href: '#contact' },
 ]
 
-export const resumeUrl = '/resume.pdf' // EDITABLE: RÉSUMÉ FILE
+export const resumeUrl = 'https://drive.google.com/file/d/1aumbRVcg0GVntdjPStU7V_Z3wrBooQKQ/view?usp=drivesdk' // EDITABLE: RÉSUMÉ FILE
